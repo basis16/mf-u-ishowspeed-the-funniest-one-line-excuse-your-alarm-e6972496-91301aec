@@ -21,6 +21,7 @@ The clock did its job at 7:00; the owner is the one who escalated. The twist is 
 - One line, 132 characters (limit 200), English, no links or lists in the entry itself.
 - No dependencies; Node's built-in `node:fs` only.
 - Output is deterministic: every run writes the exact same bytes to `/output/entry.txt`.
+- Revision check: the constant in `main.ts` recounts to 132 characters / 25 words (134 UTF-8 bytes; the em dash accounts for the difference), 68 characters under the limit either way. The nine-minute gap between 7:00 and 7:09 is the load-bearing detail — one snooze cycle — so the clock's resignation reads as a response to a single decision, not a morning of alarms.
 
 ---
 
