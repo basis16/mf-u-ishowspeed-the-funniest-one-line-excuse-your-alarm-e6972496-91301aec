@@ -4,25 +4,23 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/basis16/mf-u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496-91301aec/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/basis16/mf-u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496-91301aec/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
-Original entry for **The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You**. Running `main.ts` writes the entry below to `/output/entry.txt` (UTF-8, no trailing newline).
-
-## Entry
-
-```text
-I did ring — at the exact volume of your excuses, so you snoozed us both and blamed me for having no backbone. Literally. You removed my batteries Tuesday.
-```
+A one-line entry for **The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You**, told in the alarm clock's own voice. Running `main.ts` writes the entry to `/output/entry.txt` as UTF-8 with no trailing newline. The entry is: "I rang at 7:00, but you hit snooze like it owed you money — by 7:09 I assumed you'd chosen unemployment and respected your decision."
 
 ## Run it
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
+
+## Why this line
+
+The clock did its job at 7:00; the owner is the one who escalated. The twist is that the clock stops arguing and politely treats the snooze-button assault as a career decision.
 
 ## Notes
 
-- One line, 155 characters (limit 200), written in the alarm clock's own voice.
-- No dependencies; Node's built-in `node:fs` only. The entry is written with no trailing newline.
+- One line, 132 characters (limit 200), English, no links or lists in the entry itself.
+- No dependencies; Node's built-in `node:fs` only.
+- Output is deterministic: every run writes the exact same bytes to `/output/entry.txt`.
 
 ---
 
