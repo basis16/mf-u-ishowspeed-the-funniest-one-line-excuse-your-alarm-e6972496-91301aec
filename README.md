@@ -14,13 +14,14 @@ node main.ts
 
 ## Why this line
 
-The clock did its job at 7:00; the owner is the one who escalated. The twist is that the clock stops arguing and politely treats the snooze-button assault as a career decision.
+The clock did its job at 7:00; the owner is the one who escalated. The twist is that the clock stops arguing and politely treats the snooze-button assault as a career decision. That deadpan respect — not anger, not a louder ring — is the joke: the alarm accepts the owner's choice faster than the owner probably will, and the specific times (7:00, then 7:09) make the resignation feel like a considered verdict after exactly one snooze cycle rather than a generic complaint about mornings.
 
 ## Notes
 
 - One line, 132 characters (limit 200), English, no links or lists in the entry itself.
 - No dependencies; Node's built-in `node:fs` only.
 - Output is deterministic: every run writes the exact same bytes to `/output/entry.txt`.
+- Verified after revision: `node main.ts` exits cleanly and `/output/entry.txt` still contains exactly the 132-character entry above (134 UTF-8 bytes, no trailing newline), unchanged from the builder's version — only this README was revised.
 - Revision check: the constant in `main.ts` recounts to 132 characters / 25 words (134 UTF-8 bytes; the em dash accounts for the difference), 68 characters under the limit either way. The nine-minute gap between 7:00 and 7:09 is the load-bearing detail — one snooze cycle — so the clock's resignation reads as a response to a single decision, not a morning of alarms.
 
 ---
